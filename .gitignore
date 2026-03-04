@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dataset_uploads/
+lora_models/
+outputs/
+.env
